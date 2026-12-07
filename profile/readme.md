@@ -1,0 +1,133 @@
+<div align="center">
+
+  **English** · [Русский](README_RU.md)
+  
+  <img width="90" height="90" alt="FlaxyIcon" src="https://raw.githubusercontent.com/getflaxy/.github/main/FlaxyIcon.png" />
+
+  # FlaxyIDE
+
+   <h6 align="center">formerly BetterDevelNext</h6>
+
+  ### Design it. Code it. Ship it.
+  **A fast, friendly IDE for building Windows apps, powered by DevelNext and FXEdition.**
+
+</div>
+
+---
+
+> [!IMPORTANT]
+> FlaxyIDE is still being translated into English. The interface is currently about 25% translated, so some parts may appear in Russian.
+> 
+> If you only speak English, thank you for your patience. Full English support is on the way!
+
+## ✨ What is FlaxyIDE?
+
+FlaxyIDE takes the proven DevelNext platform and turns it into a smoother, more modern place to build software. Drag components onto a canvas, write the logic next to them, and compile everything into a standalone `.exe` you can hand to anyone.
+
+No heavyweight setup. No maze of menus. Whether you are writing your very first program or your fiftieth, FlaxyIDE keeps the path from idea to finished app short.
+
+## 🚀 Features
+
+| | |
+|---|---|
+| 🎨 **Visual designer** | Build interfaces by placing ready-made components instead of writing layout code by hand. |
+| 🛠️ **Full coding toolkit** | Write, edit, and process code in one place with a rich set of developer tools. |
+| 📚 **Huge standard library** | Lean on a wide range of built-in functions and classes so you write less boilerplate. |
+| 📁 **Project manager** | Add, remove, rename, and reorganize files and folders without leaving the IDE. |
+| 📦 **One-click builds** | Compile your project into a self-contained executable that is ready to distribute. |
+| 🧭 **Modern interface** | A refreshed, intuitive UI designed for long, comfortable work sessions. |
+
+## 🔄 How it works
+
+**🆕 Create** ➜ **🎨 Design** ➜ **⌨️ Code** ➜ **▶️ Test** ➜ **📦 Build** ➜ **🌍 Share**
+
+1. **Create** a new project from the project manager.
+2. **Design** your windows with the visual builder.
+3. **Code** the behavior with the standard library at your side.
+4. **Build** a standalone executable and send it to the world.
+
+## 📥 Get FlaxyIDE
+
+Always grab the latest release for the most stable and optimized experience.
+
+<div align="center">
+
+<a href="https://github.com/getflaxy/ide/releases/latest/download/FlaxyIDESetup.exe" title="Download from GitHub"><img src="https://user-images.githubusercontent.com/69304392/148696068-0cfea65d-b18f-4685-82b5-329a330b1c0d.png" alt="Download from GitHub" height="58" align="middle" /></a>&nbsp;&nbsp;<a href="https://betterdevelnext.en.uptodown.com/windows" title="Download from Uptodown"><img src="https://stc.utdstc.com/img/mediakit/download-gio-small-b.png" alt="Download from Uptodown" height="58" align="middle" /></a>
+
+</div>
+
+### Installation in 4 steps
+
+1. Download the installer using the link above.
+2. Run `FlaxyIDESetup.exe`.
+3. Follow the on-screen instructions. The installer will offer to install **bbruntime**, which FlaxyIDE needs to run correctly (skipped automatically if you already have it).
+4. Wait for the installation to finish and launch the program.
+
+## 💡 Wishlist
+
+FlaxyIDE is shaped by the people who use it. Here is what is on the radar, and where you can add your own ideas.
+
+### On the radar
+We are creating Issues for things that will be added. [Click Here!](https://github.com/getflaxy/ide/issues)
+
+### Make a wish
+
+1. Open the [Issues](https://github.com/getflaxy/ide/issues) tab.
+2. Click **New issue** and label it as a **feature request**.
+3. Tell us what problem it solves and how you picture it working.
+4. Give existing requests a 👍 to help decide what comes next.
+
+## ❓ FAQ
+
+<details>
+<summary><b>Is FlaxyIDE good for beginners?</b></summary>
+
+Yes. The visual designer and the built-in library let you get a working app on screen quickly, and the same tools scale up to larger projects.
+</details>
+
+<details>
+<summary><b>What is bbruntime and why does the installer ask for it?</b></summary>
+
+It is a runtime component that FlaxyIDE needs in order to work properly. The installer offers to set it up for you if it is missing.
+</details>
+
+<details>
+<summary><b>Can I share the programs I build?</b></summary>
+
+Yes. Projects compile into a standalone executable, so you can distribute them without asking people to install your source or the IDE.
+</details>
+
+<details>
+<summary><b>I found a bug. Where do I report it?</b></summary>
+
+Open an issue in the [Issues](https://github.com/getflaxy/ide/issues) tab with a short description and steps to reproduce.
+</details>
+
+## 🌐 Author & Socials
+
+Want to follow the development, see what the **bbzer0** is working on, and get news about FlaxyIDE and other projects? Join the Telegram channel. Everyone is welcome!
+
+<table>
+  <tr>
+    <td align="center" width="64">
+      <a href="https://t.me/bbzer0_community">
+        <img src="https://github.com/user-attachments/assets/6a992317-a16b-4f6e-a596-81aad27f5d2d" width="32" height="32" alt="Telegram" />
+      </a>
+    </td>
+    <td>
+      <b><a href="https://t.me/bbzer0_community"><i>my name is bbzer0</i> on Telegram</a></b><br />
+      Information about our projects, updates, and announcements.<br />
+      <sub>🇷🇺 The channel is in Russian. Please join us!</sub>
+    </td>
+  </tr>
+</table>
+
+## 🙏 Credits
+
+Built on top of **DevelNext** and **FXEdition**. Thanks to everyone behind those projects.
+
+---
+
+<div align="center">
+  Made with ❤️ by <a href="https://github.com/timinside">bbzer0</a>
+</div>
